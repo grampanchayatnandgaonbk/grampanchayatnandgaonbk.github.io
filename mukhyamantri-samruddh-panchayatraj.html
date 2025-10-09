@@ -1,1 +1,143 @@
 
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ग्रामपंचायत  नांदगाव (BK)</title>
+  <meta name="description" content="Grampanchayat Nandgaon BK - माहिती, सेवा, संपर्क" />
+  <style>
+    /* ---------- Reset & base ---------- */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial;line-height:1.5;color:#222;background:#f7f9fb}
+    a{text-decoration:none;color:inherit}
+
+    /* ---------- Container ---------- */
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    /* ---------- Header / Nav ---------- */
+    header{background:#fff;border-bottom:1px solid #e6eef6}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:60px;height:60px;border-radius:8px;object-fit:cover}
+    .brand h1{font-size:20px;margin:0}
+    nav ul{list-style:none;display:flex;gap:12px;margin:0;padding:0}
+    nav a{padding:8px 12px;border-radius:6px;color:#0b3b5f}
+    nav a:hover{background:#eaf3fb}
+
+    /* ---------- Hero ---------- */
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:42px 0}
+    .hero .text h2{margin:0 0 8px;font-size:28px;color:#073b57}
+    .hero .text p{margin:0;color:#234d63}
+    .hero .actions{margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:#0b63a7;color:#fff;font-weight:600}
+    .btn.secondary{background:#eef6fb;color:#0b3b5f;border:1px solid #cfe7fb}
+
+    /* ---------- Grid cards ---------- */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+    .card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 1px 2px rgba(15,23,42,0.04);border:1px solid #eef6f9}
+    .card h3{margin:0 0 8px;font-size:18px;color:#083248}
+    .card p{margin:0;color:#2e596e}
+
+    /* ---------- About / Contact ---------- */
+    section{margin:28px 0}
+    .two-col{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    .contact-card{background:#fff;padding:16px;border-radius:10px;border:1px solid #e6eef6}
+
+    /* ---------- Footer ---------- */
+    footer{padding:16px 0;color:#5b6f7a}
+
+    /* ---------- Responsive ---------- */
+    @media (max-width:900px){
+      .two-col{grid-template-columns:1fr}
+      .hero{padding:28px 0}
+      .brand img{width:48px;height:48px}
+    }
+
+    /* ---------- Accessibility helpers ---------- */
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <!-- Replace src with your logo or village image -->
+        <img src="logo.png" alt="logo" onerror="this.style.display='none'">
+        <div>
+          <h1>मुख्यमंत्री समृद्ध पंचायतराज अभियान</h1>
+          <div style="font-size:12px;color:#4a6a7a"></div>
+        </div>
+      </div>
+      <nav aria-label="मुख्य नेव्हिगेशन">
+        <ul>
+          <li><a href="#home">मुख्यपृष्ठ</a></li>
+          <li><a href="#about">आमच्याबद्दल</a></li>
+          <li><a href="#services">सेवा</a></li>
+          <li><a href="#contact">संपर्क</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+    
+
+     
+    </section>
+
+    <section id="services">
+    
+         
+    </section>
+
+    
+     
+
+     
+  
+
+  
+
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>&copy; <span id="year"></span> ग्रामपंचायत नंदगाव (BK). सर्व हक्क राखीव.</div>
+      <div style="font-size:13px;color:#4a6a7a">Website built with HTML • CSS • JavaScript</div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple client-side behaviour only (no server dependencies)
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const msg = document.getElementById('msg').value.trim();
+      const status = document.getElementById('formStatus');
+      if(!name||!msg){ status.textContent = 'कृपया सर्व फील्ड भरा.'; return false }
+
+      // As we are restricted to static HTML/JS, we'll simulate a submission.
+      // Replace this block with a call to your server or third-party form handler (Formspree, Getform, Google Forms, etc.)
+      status.textContent = 'संदेश पाठवला जात आहे...';
+      setTimeout(()=>{
+        status.textContent = 'आपला संदेश यशस्वीरित्या पाठविला गेला. आम्ही लवकरच संपर्क करु.';
+        document.getElementById('contactForm').reset();
+      },800);
+      return false;
+    }
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth',block:'start'}) }
+      })
+    })
+  </script>
+</body>
+</html>
